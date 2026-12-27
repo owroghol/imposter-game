@@ -2372,7 +2372,7 @@ var qrcode = function() {
 <script>
 "use strict";
 /* Free public message relays. Every message goes through all that are reachable; duplicates are dropped. */
-const BROKERS = ["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt","wss://mqtt.eclipseprojects.io:443/mqtt"];
+const BROKERS = ["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt","wss://test.mosquitto.org:8081/mqtt"];
 const PREFIX = "imposter-party-7k2/";
 const MAX_PLAYERS = 20;
 const app = document.getElementById("app"), net = document.getElementById("net");
